@@ -1,0 +1,23 @@
+{
+  "_comment": "Conservative safe defaults. Run 'python calibrate.py <joint>' interactively to set real mechanical limits.",
+  "base": {
+    "channel": 0,
+    "min_us": 1000,
+    "max_us": 2360
+  },
+  "gripper": {
+    "channel": 1,
+    "min_us": 640,
+    "max_us": 2400
+  },
+  "elbow": {
+    "channel": 2,
+    "min_us": 1490,
+    "max_us": 2400
+  },
+  "shoulder": {
+    "channel": 3,
+    "min_us": 600,
+    "max_us": 1410
+  }
+}
